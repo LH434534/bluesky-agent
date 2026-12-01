@@ -2184,5 +2184,21 @@
       "kept": 331
     },
     "at": "2026-11-30T20:52:02.208975Z"
+  },
+  {
+    "ok": false,
+    "fetched": 266,
+    "clusters": 205,
+    "confirmed": 75,
+    "queued": false,
+    "reason": "no model available for role draft: pollinations: http 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 reply every 45 seconds per IP. Retry after 33s, or get unlimited replies with a Poll",
+    "sources": {
+      "gdelt_raw": 0,
+      "wikipedia_raw": 0,
+      "rss_raw": 276,
+      "hn_raw": 40,
+      "kept": 266
+    },
+    "at": "2026-12-01T10:25:28.156891Z"
   }
 ]
