@@ -49,11 +49,11 @@
   },
   "openrouter-public": {
     "status": 200,
-    "body": "{\"data\":[{\"id\":\"amazon/ergo-1.0\",\"canonical_slug\":\"amazon/ergo-1.0-20261201\",\"hugging_face_id\":\"Amazon-FMR/Ergo\",\"name\":\"Amazon Ergo\",\"created\":1796147413,\"description\":\"Amazon Ergo is an open-weight "
+    "body": "{\"data\":[{\"id\":\"~recursive/flint-latest:free\",\"canonical_slug\":\"~recursive/flint-latest\",\"alias_target\":{\"slug\":\"recursive/flint-v1.1\",\"name\":\"Recursive: Flint 1.1\"},\"hugging_face_id\":null,\"name\":\"Rec"
   },
   "ollama-cloud": {
     "status": 200,
-    "body": "{\"models\":[{\"name\":\"deepseek-v4.1-flash\",\"model\":\"deepseek-v4.1-flash\",\"modified_at\":\"2026-09-10T03:00:00Z\",\"size\":486723007816,\"digest\":\"97308b916fc3\",\"details\":{\"parent_model\":\"\",\"format\":\"\",\"family"
+    "body": "{\"models\":[{\"name\":\"mimo-v2.6-pro\",\"model\":\"mimo-v2.6-pro\",\"modified_at\":\"2026-09-22T09:00:00-07:00\",\"size\":542177872920,\"digest\":\"e3752bf0ce88\",\"details\":{\"parent_model\":\"\",\"format\":\"\",\"family\":\"\",\"f"
   },
   "cloudflare": {
     "status": 0,
