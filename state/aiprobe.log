@@ -49,11 +49,11 @@
   },
   "openrouter-public": {
     "status": 200,
-    "body": "{\"data\":[{\"id\":\"~recursive/flint-latest:free\",\"canonical_slug\":\"~recursive/flint-latest\",\"alias_target\":{\"slug\":\"recursive/flint-v1.1\",\"name\":\"Recursive: Flint 1.1\"},\"hugging_face_id\":null,\"name\":\"Rec"
+    "body": "{\"data\":[{\"id\":\"minimax/minimax-m4\",\"canonical_slug\":\"minimax/minimax-m4-20261203\",\"hugging_face_id\":\"\",\"is_open_weight\":false,\"name\":\"MiniMax: MiniMax M4\",\"created\":1796311489,\"description\":\"MiniMax "
   },
   "ollama-cloud": {
     "status": 200,
-    "body": "{\"models\":[{\"name\":\"mimo-v2.6-pro\",\"model\":\"mimo-v2.6-pro\",\"modified_at\":\"2026-09-22T09:00:00-07:00\",\"size\":542177872920,\"digest\":\"e3752bf0ce88\",\"details\":{\"parent_model\":\"\",\"format\":\"\",\"family\":\"\",\"f"
+    "body": "{\"models\":[{\"name\":\"clef:27b\",\"model\":\"clef:27b\",\"modified_at\":\"2026-10-04T09:00:00-07:00\",\"size\":54969731792,\"digest\":\"490a326b58a0\",\"details\":{\"parent_model\":\"\",\"format\":\"\",\"family\":\"\",\"families\":nu"
   },
   "cloudflare": {
     "status": 0,
