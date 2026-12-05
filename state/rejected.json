@@ -2,23 +2,6 @@
   {
     "ok": false,
     "reason": "too similar to recent post",
-    "text": "Na última sprint, config meus pipelines: 5k de commits, 12 builds diárias, 85% de coverage, 0 deploys falhados. O que virou demo foi quando o canary estava com 300k hits e nossa API descobriu 3.7ms latency sob carga. Resultado: franqueio real, não simulação.",
-    "topic": "automation that actually ships instead of demos",
-    "at": "2026-11-18T11:29:59.416025Z"
-  },
-  {
-    "ok": false,
-    "reason": "no model available for role draft: pollinations: http 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model wit",
-    "at": "2026-11-18T18:41:27.886222Z"
-  },
-  {
-    "ok": false,
-    "reason": "no model available for role draft: pollinations: http 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 reply every 45 seconds per IP. Retry after 32s, or get unlimited replies with a poll",
-    "at": "2026-11-18T18:41:32.426993Z"
-  },
-  {
-    "ok": false,
-    "reason": "too similar to recent post",
     "text": "Reparei que o Ghost 4.15 roda em 220 kB RAM, 3 vCPU, 300 MB SSD. Criei um serviço systemd com manutenção via cron 15m. O logger silencioso captura erro 502, mas sem logs spam. Apenas 1 job, 0 execuções falhas em 30 dias.",
     "topic": "small web, self-hosted tools, quiet automation",
     "at": "2026-11-18T20:24:37.947587Z"
@@ -1234,5 +1217,26 @@
     "text": "3h da manhã, 100ml de café, 27mm de broca de 1,6cm. Coloquei 2m de cabo RJ45 num duto de PVC sem luz. Torque 0,8Nm na placa, uso régua de dobras. Falha: fio queimou. Substituí‑o por 1,5W, tudo gira. O silêncio ajuda.",
     "topic": "building things at 3am and why it works",
     "at": "2026-12-05T02:51:51.124549Z"
+  },
+  {
+    "ok": false,
+    "reason": "too similar to recent post",
+    "text": "3h da manhã, 100ml de café, 27mm de broca de 1,6cm. Coloquei 2m de cabo RJ45 num duto de PVC sem luz. Torque 0,8Nm na placa, uso régua de dobras. Falha: fio queimou. Substituí‑o por 1,5W, tudo gira. O silêncio ajuda.",
+    "topic": "building things at 3am and why it works",
+    "at": "2026-12-05T11:45:55.450105Z"
+  },
+  {
+    "ok": false,
+    "reason": "too similar to recent post",
+    "text": "Na última sprint, config meus pipelines: 5k de commits, 12 builds diárias, 85% de coverage, 0 deploys falhados. O que virou demo foi quando o canary estava com 300k hits e nossa API descobriu 3.7ms latency sob carga. Resultado: franqueio real, não simulação.",
+    "topic": "automation that actually ships instead of demos",
+    "at": "2026-12-05T11:45:55.867506Z"
+  },
+  {
+    "ok": false,
+    "reason": "too similar to recent post",
+    "text": "Na última sprint, config meus pipelines: 5k de commits, 12 builds diárias, 85% de coverage, 0 deploys falhados. O que virou demo foi quando o canary estava com 300k hits e nossa API descobriu 3.7ms latency sob carga. Resultado: franqueio real, não simulação.",
+    "topic": "automation that actually ships instead of demos",
+    "at": "2026-12-05T11:45:56.193020Z"
   }
 ]
