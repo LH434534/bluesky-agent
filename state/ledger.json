@@ -1529,6 +1529,12 @@
       "target": "",
       "ok": false,
       "at": "2026-12-07T01:17:30.489271Z"
+    },
+    {
+      "kind": "auth",
+      "target": "",
+      "ok": false,
+      "at": "2026-12-07T09:57:54.414596Z"
     }
   ],
   "errors": [
@@ -2671,6 +2677,11 @@
       "kind": "auth",
       "error": "bsky http 401: {\"error\":\"AuthenticationRequired\",\"message\":\"Invalid identifier or password\"}",
       "at": "2026-12-07T01:17:30.489271Z"
+    },
+    {
+      "kind": "auth",
+      "error": "bsky http 401: {\"error\":\"AuthenticationRequired\",\"message\":\"Invalid identifier or password\"}",
+      "at": "2026-12-07T09:57:54.414596Z"
     }
   ],
   "followed": {
