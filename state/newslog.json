@@ -2504,5 +2504,21 @@
       "kept": 270
     },
     "at": "2026-12-11T17:41:36.972227Z"
+  },
+  {
+    "ok": false,
+    "fetched": 307,
+    "clusters": 241,
+    "confirmed": 89,
+    "queued": false,
+    "reason": "no model available for role draft: pollinations: http 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model wit",
+    "sources": {
+      "gdelt_raw": 61,
+      "wikipedia_raw": 0,
+      "rss_raw": 283,
+      "hn_raw": 40,
+      "kept": 307
+    },
+    "at": "2026-12-12T09:12:32.335872Z"
   }
 ]

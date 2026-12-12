@@ -1254,5 +1254,15 @@
     "ok": false,
     "reason": "no model available for role draft: pollinations: http 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 reply every 45 seconds per IP. Retry after 30s, or get unlimited replies with a Poll",
     "at": "2026-12-11T17:41:36.971056Z"
+  },
+  {
+    "ok": false,
+    "reason": "no model available for role draft: pollinations: http 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model wit",
+    "at": "2026-12-12T09:12:28.009213Z"
+  },
+  {
+    "ok": false,
+    "reason": "no model available for role draft: pollinations: http 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model wit",
+    "at": "2026-12-12T09:12:32.333817Z"
   }
 ]
