@@ -49,11 +49,11 @@
   },
   "openrouter-public": {
     "status": 200,
-    "body": "{\"data\":[{\"id\":\"google/gemini-nano-banana-3\",\"canonical_slug\":\"google/gemini-nano-banana-3-20261208\",\"hugging_face_id\":null,\"is_open_weight\":false,\"name\":\"Google: Nano Banana 3\",\"created\":1796749366,\""
+    "body": "{\"data\":[{\"id\":\"openai/gpt-6.3-astra\",\"canonical_slug\":\"openai/gpt-6.3-astra-20261211\",\"hugging_face_id\":null,\"is_open_weight\":false,\"name\":\"OpenAI: GPT-6.3 Astra\",\"created\":1796996550,\"description\":\""
   },
   "ollama-cloud": {
     "status": 200,
-    "body": "{\"models\":[{\"name\":\"glm-5.4\",\"model\":\"glm-5.4\",\"modified_at\":\"2026-12-01T08:00:00-08:00\",\"size\":0,\"digest\":\"af8b68fbae49\",\"details\":{\"parent_model\":\"\",\"format\":\"\",\"family\":\"\",\"families\":null,\"paramete"
+    "body": "{\"models\":[{\"name\":\"clef:27b\",\"model\":\"clef:27b\",\"modified_at\":\"2026-10-04T09:00:00-07:00\",\"size\":54969731792,\"digest\":\"490a326b58a0\",\"details\":{\"parent_model\":\"\",\"format\":\"\",\"family\":\"\",\"families\":nu"
   },
   "cloudflare": {
     "status": 0,
